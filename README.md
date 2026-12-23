@@ -4,19 +4,12 @@ MS Quantitative Finance
 
 📬 cwacker@fordham.edu · [ORCID](https://orcid.org/0009-0009-0129-0912) · [LinkedIn](https://www.linkedin.com/in/ciara-mary-wacker-b842781bb/)
 
----
-
-## About
-
-I research quantitative signals and market structure — currently focused on alpha lifecycle dynamics, regime detection, and narrative-driven mispricing. My background in empirical research (7 peer-reviewed publications in psychology) gives me a rigorous lens for working with noisy, high-dimensional data.
-
----
 
 ## Tools & Skills
 
-**Languages:** Python · C++ · R · SQL (developing)  
+**Languages:** Python · C++ · R · SQL
 **Libraries:** pandas · NumPy · statsmodels · scikit-learn · hmmlearn · matplotlib  
-**Finance:** Bloomberg Terminal (developing) · factor models · time series analysis  
+**Finance:** Bloomberg Terminal · factor models · time series analysis  
 **Methods:** Hidden Markov Models · cointegration · regime detection · agent-based modeling · Fama-French factor analysis
 
 ---
